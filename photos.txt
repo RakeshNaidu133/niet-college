@@ -1,0 +1,11 @@
+campus https://images.unsplash.com/photo-1562774053-701939374585
+library https://images.unsplash.com/photo-1521587760476-6c12a4b040da
+circuits https://images.unsplash.com/photo-1518770660439-4636190af475
+code https://images.unsplash.com/photo-1517694712202-14dd9538aa97
+civil https://images.unsplash.com/photo-1503387762-592deb58ef4e
+mechanical https://images.unsplash.com/photo-1581092160562-40aa08e78837
+student https://images.unsplash.com/photo-1523240795612-9a054b0db644
+electric https://images.unsplash.com/photo-1473341304170-971dccb5ac1e
+research https://images.unsplash.com/photo-1532094349884-543bc11b234d
+sports https://images.unsplash.com/photo-1461896836934-ffe607ba8211
+network https://images.unsplash.com/photo-1558494949-ef010cbdcc31
